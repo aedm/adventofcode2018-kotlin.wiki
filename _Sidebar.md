@@ -1,6 +1,6 @@
 # Custom sidebar
 
-- item 1
+- [test1](https://github.com/aedm/adventofcode2018-kotlin/wiki/Test-page-1)
 - item 2
 - item 3
 
